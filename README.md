@@ -1,4 +1,4 @@
-<h1 align="center"> IBM Full Stack Software Developer Certificate <br> Developing AI Applications with Python and Flask </h1>
+<h1 align="center"> IBM - Developing AI Applications with Python and Flask </h1>
 
 <div align="center">
   <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge"/>
